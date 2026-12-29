@@ -16,8 +16,8 @@ export default function Home() {
         </div>
       </div>
 
-      <div className='sm:my-0 my-[20dvh]'/>
-      <div className='z-1 gap-10 flex flex-col items-center justify-center sm:scale-100 scale-90 w-[100vw] h-[100vh] sm:h-[100vh] text-white sm:[&>div]:w-[40vw]'>
+      <div className='3xl:my-0 my-[20dvh]'/>
+      <div className='z-1 gap-10 flex flex-col items-center justify-center lg:scale-100 scale-90 w-[100vw] h-[100vh] text-white lg:[&>div]:w-[40vw]'>
         <div className=''>
           <p id='about' className='text-[75px] leading-[1] sm:mb-0 mb-6'>What's Playtime?</p>
           <p className='text-4xl font-["CoolveticaLight"]'>Playtime is a simple app / game launcher that supports all versions from iOS 16 and beyond.<br/>It allows apps to be opened via a URL or Bundle ID.</p>
