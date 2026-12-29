@@ -1,69 +1,63 @@
-import Image from "next/image";
+'use client'
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <section className="flex flex-col items-center justify-center">
+      <div className='z-1 gap-2 flex flex-col items-center justify-center sm:scale-100 scale-90 w-[100vw] h-[100vh] text-white'>
+        <img src='favicon.ico' className='w-50'/>
+        <p className='text-[100px]'>Playtime</p>
+        <p className='font-["CoolveticaLight"] text-3xl'>An iOS game launcher that tries not to suck</p>
+        <div className='flex flex-col gap-5 mt-4'>
+          <a className='text-center text-xl scale-113 rounded-full bg-white/20 hover:scale-118 active:scale-108 duration-300 transition-all p-3' href='https://github.com/lowkeyfil/Playtime/releases/latest'>Download the app</a>
+          <a className='text-center text-xl rounded-full bg-white/20 hover:scale-105 active:scale-95 duration-300 transition-all p-3' href='https://discord.gg/Zm2WrjvVaf'>Join the Discord</a>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className='flex mt-10'>
+          <a className='w-12 h-12 flex flex-col justify-center items-center hover:bg-white/20 rounded-full hover:scale-110 active:scale-90 duration-300 transition-all' href='#about'><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#ffffff"><path d="M480-80 200-360l56-57 184 184v-287h80v287l184-183 56 56L480-80Zm-40-520v-120h80v120h-80Zm0-200v-80h80v80h-80Z"/></svg></a>
         </div>
-      </main>
-    </div>
+      </div>
+
+      <div className='sm:my-0 my-[20dvh]'/>
+      <div className='z-1 gap-10 flex flex-col items-center justify-center sm:scale-100 scale-90 w-[100vw] h-[100vh] sm:h-[100vh] text-white sm:[&>div]:w-[40vw]'>
+        <div className=''>
+          <p id='about' className='text-[75px] leading-[1] sm:mb-0 mb-6'>What's Playtime?</p>
+          <p className='text-4xl font-["CoolveticaLight"]'>Playtime is a simple app / game launcher that supports all versions from iOS 16 and beyond.<br/>It allows apps to be opened via a URL or Bundle ID.</p>
+        </div>
+        <div className=''>
+          <p className='text-[75px]'>Why?</p>
+          <p className='text-4xl font-["CoolveticaLight"]'>Most game launchers on mobile aren't that great, UI isn't that good, half the features are locked behind paywalls, or they simply don't support older iOS versions.<br/>It's also a chance for me to learn some swift.</p>
+        </div>
+        <div className='w-full'>
+          <p className='text-[75px]'>Credits</p>
+          <div className='flex flex-col gap-2'>
+            <a className='flex gap-2 items-start justify-center rounded-full hover:bg-white/20 rounded-full hover:scale-105 active:scale-95 duration-300 transition-all p-2 w-fit' href='https://github.com/lowkeyfil' target='_blank'>
+              <img src='https://avatars.githubusercontent.com/u/180266120' className='w-17 h-17 rounded-full'/>
+              <div className='flex flex-col mx-5'>
+                <p className='text-3xl'>Fil</p>
+                <p className='text-xl'>Developer</p>
+              </div>
+            </a>
+            <a className='flex gap-2 items-start justify-center rounded-full hover:bg-white/20 rounded-full hover:scale-105 active:scale-95 duration-300 transition-all p-2 w-fit' href='https://github.com/rooootdev' target='_blank'>
+              <img src='https://avatars.githubusercontent.com/u/103732419' className='w-17 h-17 rounded-full'/>
+              <div className='flex flex-col mx-5'>
+                <p className='text-3xl'>Roooot</p>
+                <p className='text-xl'>Bundle ID helper + controller help</p>
+              </div>
+            </a>
+            <a className='flex gap-2 items-start justify-center rounded-full hover:bg-white/20 rounded-full hover:scale-105 active:scale-95 duration-300 transition-all p-2 w-fit' href='https://github.com/squairdev' target='_blank'>
+              <img src='https://avatars.githubusercontent.com/u/151537466' className='w-17 h-17 rounded-full'/>
+              <div className='flex flex-col mx-5'>
+                <p className='text-3xl'>Squair</p>
+                <p className='text-xl'>Website developer</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div className='flex gap-7.5 my-5 justify-center'>
+          <a className='rotate-180 w-12 h-12 flex flex-col justify-center items-center hover:bg-white/20 rounded-full hover:scale-110 active:scale-90 duration-300 transition-all' href='#'><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#ffffff"><path d="M480-80 200-360l56-57 184 184v-287h80v287l184-183 56 56L480-80Zm-40-520v-120h80v120h-80Zm0-200v-80h80v80h-80Z"/></svg></a>
+          <a className='w-12 h-12 flex flex-col justify-center items-center hover:bg-white/20 rounded-full hover:scale-110 active:scale-90 duration-300 transition-all' href='https://github.com/squairdev/playtime-web' target='_blank'><img src='https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg' className='brightness-0 invert w-[50%]'/></a>
+
+        </div>
+      </div>
+    </section>
   );
 }
